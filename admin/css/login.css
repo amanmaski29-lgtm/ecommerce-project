@@ -1,0 +1,12 @@
+*{
+  padding:0px;
+  margin:0px;
+  box-sizing:border-box;
+}
+#loginbox{
+  width:350px;
+  height:350px;
+  box-shadow:0px 8px 8px 8px blue;
+  background-color:white;
+  margin:150px auto;
+}
